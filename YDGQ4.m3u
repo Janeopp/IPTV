@@ -307,8 +307,6 @@ http://39.134.39.39/000000001000PLTV/88888888/224/3221226340/index.m3u8
 http://39.134.39.39/000000001000PLTV/88888888/224/3221226913/index.m3u8
 #EXTINF:-1 tvg-id="睛彩广场舞" tvg-name="睛彩广场舞" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/睛彩广场舞.png" group-title="晴彩频道",睛彩广场舞
 http://39.134.39.39/000000001000PLTV/88888888/224/3221226828/index.m3u8
-
-
 #EXTINF:-1 tvg-id="NewTV超级综艺" tvg-name="NewTV超级综艺" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/超级综艺.png" group-title="NewTV频道",超级综艺
 http://39.134.32.167:6610/270000001128/9900000019/index.m3u8?channel-id=newtv&Contentid=9900000019&livemode=1
 #EXTINF:-1 tvg-id="NewTV超级体育" tvg-name="NewTV超级体育" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/超级体育.png" group-title="NewTV频道",超级体育
@@ -427,9 +425,6 @@ http://39.134.39.39/000000001000PLTV/88888888/224/3221226820/index.m3u8
 http://39.134.39.39/000000001000PLTV/88888888/224/3221226822/index.m3u8
 #EXTINF:-1 tvg-id="漳县" tvg-name="漳县" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/漳县.png" group-title="省内频道",漳县
 http://39.134.39.39/000000001000PLTV/88888888/224/3221226824/index.m3u8
-
-
-
 #EXTINF:-1 tvg-id="CCTV1" tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/cctv-1.png" group-title="央视频道",CCTV-1
 http://39.134.32.167:6610/270000001128/9900000501/index.m3u8?channel-id=newtv&Contentid=9900000501&livemode=1
 #EXTINF:-1 tvg-id="CCTV2" tvg-name="CCTV2" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/cctv-2.png" group-title="央视频道",CCTV-2
