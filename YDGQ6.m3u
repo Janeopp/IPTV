@@ -105,8 +105,6 @@ http://[2409:8087:74F1:0021::0008]:80/000000001000PLTV/88888888/224/3221226836/i
 http://[2409:8087:74F1:0021::0008]:80/000000001000PLTV/88888888/224/3221226838/index.m3u8
 #EXTINF:-1 tvg-id="辽宁卫视4k" tvg-name="辽宁卫视4k" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/辽宁卫视4k.png" group-title="高清4K频道",辽宁卫视4K
 http://[2409:8087:74F1:0021::0008]:80/000000001000PLTV/88888888/224/3221226921/index.m3u8
-#EXTINF:-1 tvg-id="浙江卫视4k" tvg-name="浙江卫视4k" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/浙江卫视4k.png" group-title="高清4K频道",浙江卫视4K
-http://[2409:8087:74F1:0021::0008]:80/000000001000PLTV/88888888/224/3221226812/index.m3u8
 #EXTINF:-1 tvg-id="重庆卫视4k" tvg-name="重庆卫视4k" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/重庆卫视4k.png" group-title="高清4K频道",重庆卫视4K
 http://[2409:8087:74F1:0021::0008]:80/000000001000PLTV/88888888/224/3221226923/index.m3u8
 #EXTINF:-1 tvg-id="山东卫视4k" tvg-name="山东卫视4k" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/山东卫视4k.png" group-title="高清4K频道",山东卫视4K
