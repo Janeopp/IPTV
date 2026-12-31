@@ -1199,7 +1199,7 @@ http://39.134.32.167:6610/270000001128/9900000532/index.m3u8?channel-id=newtv&Co
 http://39.134.39.39/000000001000PLTV/88888888/224/3221226132/index.m3u8
 #EXTINF:-1 tvg-id="BesTV直播" tvg-name="BesTV直播" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/bestv直播.png" group-title="BesTV频道",BesTV直播
 http://[2409:8087:74F1:0021::0008]:80/000000001000PLTV/88888888/224/3221226132/index.m3u8
-#EXTINF:-1 tvg-id="BesTV网络" tvg-name="BesTV网络" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/BesTV直播.png" group-title="BesTV频道",BesTV网络
+#EXTINF:-1 tvg-id="BesTV网络" tvg-name="BesTV网络" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/bestv直播.png" group-title="BesTV频道",BesTV网络
 http://39.134.39.39/000000001000PLTV/88888888/224/3221226149/index.m3u8
-#EXTINF:-1 tvg-id="BesTV网络" tvg-name="BesTV网络" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/BesTV直播.png" group-title="BesTV频道",BesTV网络
+#EXTINF:-1 tvg-id="BesTV网络" tvg-name="BesTV网络" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/bestv直播.png" group-title="BesTV频道",BesTV网络
 http://[2409:8087:74F1:0021::0008]:80/000000001000PLTV/88888888/224/3221226149/index.m3u8
