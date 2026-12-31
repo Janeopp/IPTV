@@ -107,8 +107,6 @@ http://[2409:8087:74F1:0021::0008]:80/000000001000PLTV/88888888/224/3221226838/i
 http://[2409:8087:74F1:0021::0008]:80/000000001000PLTV/88888888/224/3221226921/index.m3u8
 #EXTINF:-1 tvg-id="重庆卫视4k" tvg-name="重庆卫视4k" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/重庆卫视4k.png" group-title="高清4K频道",重庆卫视4K
 http://[2409:8087:74F1:0021::0008]:80/000000001000PLTV/88888888/224/3221226923/index.m3u8
-#EXTINF:-1 tvg-id="山东卫视4k" tvg-name="山东卫视4k" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/山东卫视4k.png" group-title="高清4K频道",山东卫视4K
-http://[2409:8087:74F1:0021::0008]:80/000000001000PLTV/88888888/224/3221226891/index.m3u8
 #EXTINF:-1 tvg-id="咪视界4K" tvg-name="咪视界4K" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/咪视界4k.png" group-title="高清4K频道",咪视界4K
 http://[2409:8087:74F1:0021::0008]:80/000000001000PLTV/88888888/224/3221226227/index.m3u8
 #EXTINF:-1 tvg-id="安徽卫视" tvg-name="安徽卫视" tvg-logo="https://gh-proxy.org/https://github.com/Janeopp/IPTV/blob/main/logo/安徽卫视.png" group-title="卫视频道",安徽卫视
